@@ -1,0 +1,39 @@
+server:
+  # Port 8081 so this app does not clash with the Bookstore REST API on 8080.
+  port: 8081
+
+spring:
+  datasource:
+    # H2 in-memory: the DB lives as long as the JVM does.
+    # DB_CLOSE_DELAY=-1 keeps it alive between connections.
+    url: jdbc:h2:mem:orderbatch;DB_CLOSE_DELAY=-1
+    driver-class-name: org.h2.Driver
+    username: sa
+    password: ""
+  jpa:
+    # create-drop rebuilds the schema on every start — fine for a
+    # demo; in production this would be a migration tool (Flyway).
+    hibernate:
+      ddl-auto: create-drop
+    show-sql: false
+    properties:
+      hibernate:
+        format_sql: true
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+  batch:
+    jdbc:
+      # Create the Spring Batch meta-data tables (BATCH_JOB_INSTANCE,
+      # BATCH_JOB_EXECUTION, BATCH_STEP_EXECUTION, ...) on startup.
+      # In production these are managed by a migration tool.
+      initialize-schema: always
+    job:
+      # Do NOT run any job on startup; jobs are triggered explicitly
+      # via the REST endpoint (POST /api/jobs/import).
+      enabled: false
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html

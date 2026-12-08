@@ -1,0 +1,16 @@
+orderId,customerName,customerEmail,productCode,quantity,unitPrice,orderDate
+ORD-001,Alice Tan,alice.tan@example.com,PROD-A100,2,25.50,2026-12-01
+ORD-002,Bob Lee,bob.lee@example.com,PROD-B200,12,15.00,2026-12-01
+ORD-003,Carol Ng,carol.ng@example.com,PROD-A100,1,25.50,2026-12-02
+ORD-004,David Lim,david.lim@example.com,PROD-C300,5,40.00,2026-12-02
+ORD-005,Emma Wong,emma.wong@example.com,PROD-B200,0,15.00,2026-12-03
+ORD-006,Frank Chen,frank.chen@example.com,PROD-D400,3,99.99,2026-12-03
+ORD-007,Grace Ho,grace.ho@example.com,PROD-A100,10,25.50,2026-12-03
+ORD-008,Henry Yeo,henry.yeo@example.com,PROD-C300,2,-5.00,2026-12-04
+ORD-009,Irene Koh,irene.koh@example.com,PROD-B200,4,15.00,2026-12-04
+ORD-010,Jack Sim,jack.sim@example.com,PROD-D400,1,99.99,2026-12-04
+ORD-011,Karen Teo,karen.teo@example.com,PROD-A100,7,25.50,2026-12-05
+ORD-012,Leo Goh,leo.goh@example.com,PROD-C300,15,40.00,2026-12-05
+ORD-013,Mary Ong,mary.ong@example.com,PROD-B200,6,15.00,2026-12-06
+ORD-014,Nick Chua,nick.chua@example.com,PROD-D400,2,99.99,2026-12-06
+ORD-015,Olivia Tan,olivia.tan@example.com,PROD-A100,3,25.50,2026-12-07
